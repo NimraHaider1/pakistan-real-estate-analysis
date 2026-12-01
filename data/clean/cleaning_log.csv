@@ -1,0 +1,9 @@
+step,removed,remaining
+sale: bedrooms > 10,308,126697
+sale: baths > 10,15,126682
+sale: area < 100 sqft,6,126676
+sale: price/sqft outside 0.5%-99.5%,1266,125410
+rent: bedrooms > 10,224,64145
+rent: baths > 10,7,64138
+rent: area < 100 sqft,6,64132
+rent: price/sqft outside 0.5%-99.5%,637,63495
