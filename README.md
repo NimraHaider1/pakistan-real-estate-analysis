@@ -34,10 +34,20 @@ Decisions worth noting:
 
 Step-by-step log: `data/clean/cleaning_log.csv`. Code: `notebooks/02_cleaning.ipynb`.
 
+## SQL Analysis
+Cleaned data was loaded into SQLite and queried with aggregations, window functions (RANK, ROW_NUMBER) and CTEs. See `notebooks/03_sql_analysis.ipynb`.
+
+Selected results (asking prices, 2018-2019 sale listings):
+- Karachi has the highest average price per marla for houses (PKR 3.13M), followed by Islamabad (2.62M) and Lahore (2.22M).
+- 5 of the 10 most expensive areas (by price per sq ft, min. 50 listings) are in Islamabad and 5 in Karachi, none in Lahore.
+- Gross rental yield for houses (median rent per sq ft / median price per sq ft) ranges from 3.8% (Rawalpindi) to 4.6% (Karachi).
+- The market is fragmented: the 10 largest agencies hold only 4.4% of listings with a known agency.
+- A first yield query compared average rent with average sale price and overstated Islamabad at 7.1%, because rented houses are larger than sold houses. It was replaced with a per sq ft comparison.
+  
 ## Project Status
 - [x] Project setup
 - [x] Data cleaning
-- [ ] SQL analysis
+- [x] SQL analysis
 - [ ] EDA and insights
 - [ ] Price prediction model
 - [ ] Dashboard
